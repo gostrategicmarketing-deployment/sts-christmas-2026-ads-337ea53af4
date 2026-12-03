@@ -77,15 +77,15 @@ body { background: var(--color-bg); color: var(--color-fg); font-family: var(--f
   <header id="head">
     <p class="xm-eyebrow">School of Traditional Skills · Meta Ads · Countdown to Christmas 2026</p>
     <h1 class="xm-title">12 Days of Christmas Ads</h1>
-    <p class="xm-lede" data-read lang="en">So far <b data-draw="t-spend" data-source="totals" data-field="spend" data-row="0" class="dash-skeleton"></b> of the <b data-draw="t-budget" data-source="totals" data-field="budget" data-row="0" class="dash-skeleton"></b> total budget has been spent, for <b data-draw="t-purchases" data-source="totals" data-field="purchases" data-row="0" class="dash-skeleton"></b> purchases worth <b data-draw="t-revenue" data-source="totals" data-field="revenue" data-row="0" class="dash-skeleton"></b> as Meta counts them. <b data-draw="t-running" data-source="totals" data-field="running" data-row="0" class="dash-skeleton"></b> ad sets are running right now.</p>
+    <p class="xm-lede" data-read lang="en">So far <b data-draw="t-spend" data-source="totals" data-field="spend" data-row="0" class="dash-skeleton"></b> of the <b data-draw="t-budget" data-source="totals" data-field="budget" data-row="0" class="dash-skeleton"></b> total budget has been spent, for <b data-draw="t-purchases" data-source="totals" data-field="purchases" data-row="0" class="dash-skeleton"></b> purchases worth <b data-draw="t-revenue" data-source="totals" data-field="revenue" data-row="0" class="dash-skeleton"></b> as Hyros counts them. <b data-draw="t-running" data-source="totals" data-field="running" data-row="0" class="dash-skeleton"></b> ad sets are running right now.</p>
     <p class="xm-next" data-draw="next" data-source="sets"></p>
   </header>
 
   <section class="xm-tiles" id="tiles" aria-label="Campaign totals, all ad sets, campaign to date">
     <div class="xm-tile" id="tile-spend"><h3>Spent, campaign to date</h3><div class="xm-big dash-skeleton" data-draw="t-spend" data-source="totals" data-field="spend" data-row="0" data-fetchpriority="high"></div><div class="xm-sub"><span data-draw="t-pct" data-source="totals" data-field="pct_spent" data-row="0"></span> of the budget</div></div>
-    <div class="xm-tile" id="tile-purchases"><h3>Purchases</h3><div class="xm-big dash-skeleton" data-draw="t-purchases" data-source="totals" data-field="purchases" data-row="0"></div><div class="xm-sub">Meta-attributed</div></div>
-    <div class="xm-tile" id="tile-revenue"><h3>Purchase value</h3><div class="xm-big dash-skeleton" data-draw="t-revenue" data-source="totals" data-field="revenue" data-row="0"></div><div class="xm-sub">Meta-attributed</div></div>
-    <div class="xm-tile" id="tile-roas"><h3>ROAS</h3><div class="xm-big dash-skeleton" data-draw="t-roas" data-source="totals" data-field="roas" data-row="0"></div><div class="xm-sub">Purchase value ÷ spend</div></div>
+    <div class="xm-tile" id="tile-purchases"><h3>Purchases</h3><div class="xm-big dash-skeleton" data-draw="t-purchases" data-source="totals" data-field="purchases" data-row="0"></div><div class="xm-sub">Hyros, last click</div></div>
+    <div class="xm-tile" id="tile-revenue"><h3>Revenue</h3><div class="xm-big dash-skeleton" data-draw="t-revenue" data-source="totals" data-field="revenue" data-row="0"></div><div class="xm-sub">Hyros, last click</div></div>
+    <div class="xm-tile" id="tile-roas"><h3>ROAS</h3><div class="xm-big dash-skeleton" data-draw="t-roas" data-source="totals" data-field="roas" data-row="0"></div><div class="xm-sub">Hyros revenue ÷ spend</div></div>
     <div class="xm-tile" id="tile-cpa"><h3>Cost per purchase</h3><div class="xm-big dash-skeleton" data-draw="t-cpa" data-source="totals" data-field="cpa" data-row="0"></div><div class="xm-sub">Ad set goal is $50</div></div>
     <div class="xm-tile" id="tile-clicks"><h3>Link clicks</h3><div class="xm-big dash-skeleton" data-draw="t-clicks" data-source="totals" data-field="link_click" data-row="0"></div><div class="xm-sub"><span data-draw="t-cpc" data-source="totals" data-field="cpc" data-row="0"></span> per click</div></div>
   </section>
@@ -104,17 +104,17 @@ body { background: var(--color-bg); color: var(--color-fg); font-family: var(--f
   </section>
 
   <section class="xm-sec" id="spend-vs-revenue">
-    <h2>Spend and purchase value by ad set</h2>
+    <h2>Spend and Hyros revenue by ad set</h2>
     <ul class="xm-legend" aria-hidden="true">
       <li><span class="xm-sw" data-sw="0"></span>Spend</li>
-      <li><span class="xm-sw" data-sw="1"></span>Purchase value</li>
+      <li><span class="xm-sw" data-sw="1"></span>Hyros revenue</li>
     </ul>
     <div class="xm-chart dash-skeleton" id="bars-chart" data-draw="bars" data-source="sets"></div>
   </section>
 
   <section class="xm-sec" id="by-day">
     <h2>Spend by day, all ad sets</h2>
-    <p class="xm-note">Each bar is one day (Pacific time), labelled with that day's purchases.</p>
+    <p class="xm-note">Each bar is one day (Pacific time), labelled with that day's Hyros purchases.</p>
     <div class="xm-chart dash-skeleton" id="daily-chart" data-draw="daily" data-source="byday" style="min-height:200px"></div>
   </section>
 
@@ -137,7 +137,7 @@ body { background: var(--color-bg); color: var(--color-fg); font-family: var(--f
           <th data-field="landing_page_view">Landing page views</th>
           <th data-field="checkouts">Checkouts</th>
           <th data-field="purchases">Purchases</th>
-          <th data-field="revenue">Purchase value</th>
+          <th data-field="revenue">Revenue</th>
           <th data-field="roas">ROAS</th>
           <th data-field="cpa">Cost per purchase</th>
         </tr></thead>
@@ -149,8 +149,8 @@ body { background: var(--color-bg); color: var(--color-fg); font-family: var(--f
   <details id="notes">
     <summary>How these numbers are counted</summary>
     <ul>
-      <li>Everything comes live from the STS Meta ad account, campaign "Countdown to Christmas 2026 | Sales | Purchase", from its first day to now. It is pulled about once an hour.</li>
-      <li>Purchases and purchase value are Meta's own attribution for each ad set (the sets optimise for Purchase on a 7-day click window). They are not Hyros numbers and can differ from what Hyros or the checkout shows.</li>
+      <li>Spend, impressions, clicks, landing page views and checkouts come live from the STS Meta ad account, campaign "Countdown to Christmas 2026 | Sales | Purchase", from its first day to now. It is pulled about once an hour.</li>
+      <li>Purchases and revenue come from Hyros, last-click attribution, matched to each ad set by its Meta ad set id and pulled at the same time. Days are Pacific time. They are not Meta's pixel numbers, which usually run higher.</li>
       <li>CPM, CPC, ROAS and cost per purchase are worked out from the spend, impressions, clicks and purchases on the same row.</li>
       <li>Ad sets 08 to 12 are staged in Ads Manager as drafts and are listed from the launch log until they are published, so their dates and budgets are the planned ones. Once published, Meta's live figures replace them.</li>
       <li>The total budget leaves out paused ad sets that never spent (such as a paused copy of a set), so it matches the planned spend.</li>
@@ -192,7 +192,7 @@ window.xm = (() => {
 
 dash.calc('sets', {
   title: 'Each ad set, with its status and rates',
-  description: 'Joins the live ad sets with the staged drafts not yet published, works out status from the schedule, and computes CPM, CPC, ROAS and cost per purchase.',
+  description: 'Joins the live ad sets with the staged drafts not yet published, works out status from the schedule, and computes CPM, CPC, ROAS and cost per purchase. Purchases and revenue are Hyros last click.',
   inputs: ['adsets', 'drafts'],
   fn: (adsets, drafts) => {
     const now = Date.now();
@@ -201,7 +201,7 @@ dash.calc('sets', {
     const staged = (drafts || []).filter((d) => !liveIds.has(String(d.id))).map((d) => ({
       id: String(d.id), name: d.name, effective_status: 'DRAFT', start_time: d.start_time, end_time: d.end_time,
       lifetime_budget: Number(d.lifetime_budget), amount_spent: 0, impressions: 0, link_click: 0,
-      landing_page_view: 0, omni_initiated_checkout: 0, omni_purchase: 0, omni_purchase_values: 0,
+      landing_page_view: 0, omni_initiated_checkout: 0, hyros_sales: 0, hyros_revenue: 0,
     }));
     return adsets.concat(staged).map((r) => {
       const label = String(r.name).split(' | ').pop();
@@ -211,7 +211,7 @@ dash.calc('sets', {
       const status = es === 'DRAFT' ? 'Draft'
         : (es === 'ACTIVE' || es === 'IN_PROCESS') ? (now < st ? 'Scheduled' : (en && now > en) ? 'Ended' : 'Running')
         : (es === 'PAUSED' || es === 'CAMPAIGN_PAUSED') ? 'Paused' : 'Has issues';
-      const spend = r.amount_spent || 0, buys = r.omni_purchase || 0, rev = r.omni_purchase_values || 0;
+      const spend = r.amount_spent || 0, buys = r.hyros_sales || 0, rev = r.hyros_revenue || 0;
       const clicks = r.link_click || 0, imp = r.impressions || 0, budget = r.lifetime_budget;
       return {
         id: r.id, num: m ? m[1] : '', set: m ? m[2] : label, status,
@@ -228,7 +228,7 @@ dash.calc('sets', {
 
 dash.calc('totals', {
   title: 'Campaign totals',
-  description: 'Adds up spend, clicks, purchases and purchase value across every ad set, and budget across every set except paused ones that never spent; counts the sets running now.',
+  description: 'Adds up spend, clicks, Hyros purchases and revenue across every ad set, and budget across every set except paused ones that never spent; counts the sets running now.',
   inputs: ['sets'],
   fn: (sets) => {
     const r2 = (v) => v == null ? null : Math.round(v * 100) / 100;
@@ -251,8 +251,8 @@ dash.calc('byday', {
   inputs: ['daily'],
   fn: (daily) => d3.rollups(daily, (v) => ({
     spend: Math.round(d3.sum(v, (d) => d.amount_spent) * 100) / 100,
-    purchases: d3.sum(v, (d) => d.omni_purchase),
-    revenue: Math.round(d3.sum(v, (d) => d.omni_purchase_values) * 100) / 100,
+    purchases: d3.sum(v, (d) => d.hyros_sales || 0),
+    revenue: Math.round(d3.sum(v, (d) => d.hyros_revenue || 0) * 100) / 100,
   }), (d) => d.date).map(([date, o]) => ({ date, ...o })).sort((a, b) => a.date.localeCompare(b.date)),
 });
 </script>
@@ -352,7 +352,7 @@ dash.calc('byday', {
     const W = Math.max(280, el.clientWidth || 600), rowH = 54, H = rows.length * rowH;
     const tip = document.createElement('div'); tip.className = 'xm-tip'; tip.hidden = true;
     const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
-      .attr('role', 'img').attr('aria-label', 'Spend and Meta-attributed purchase value for each ad set that has spent');
+      .attr('role', 'img').attr('aria-label', 'Spend and Hyros revenue for each ad set that has spent');
     el.appendChild(tip);
     const right = 64;
     const x = d3.scaleLinear().domain([0, d3.max(rows, (d) => Math.max(d.spend, d.revenue)) || 1]).range([0, W - right - 4]);
@@ -368,7 +368,7 @@ dash.calc('byday', {
     g.append('rect').attr('width', W).attr('height', rowH).style('fill', 'transparent')
       .on('mousemove', (ev, d) => tipAt(el, tip, ev, [
         ['strong', `${d.num} ${d.set}`],
-        ['span', `Spend ${xm.money2(d.spend)} · value ${xm.money2(d.revenue)}`],
+        ['span', `Spend ${xm.money2(d.spend)} · Hyros revenue ${xm.money2(d.revenue)}`],
         ['span', `${xm.int(d.purchases)} purchases · ${d.cpa == null ? 'no purchases' : xm.money2(d.cpa) + ' each'}`],
       ]))
       .on('mouseleave', () => { tip.hidden = true; });
@@ -438,7 +438,7 @@ fetch('data.json?cb=' + Date.now(), { cache: 'no-store' }).then((r) => { if (!r.
   _src.daily = { status: 'ok', data: d.daily };
   _calcs.forEach(([id, o]) => { _src[id] = { status: 'ok', data: o.fn(...o.inputs.map((i) => _src[i].data)) }; });
   const u = document.getElementById('updated');
-  u.textContent = 'Data pulled from Meta ' + new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }).format(new Date(d.updated)) + ' PT. Refreshes about every hour.';
+  u.textContent = 'Data pulled from Meta and Hyros ' + new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }).format(new Date(d.updated)) + ' PT. Refreshes about every hour.';
   _run();
 }).catch(() => { ['adsets','drafts','daily','sets','totals','byday'].forEach((k) => _src[k] = { status: 'error', data: [] }); _run(); });
 let _w = 0; window.addEventListener('resize', () => { if (Math.abs(innerWidth - _w) > 20) { _w = innerWidth; _run(); } });

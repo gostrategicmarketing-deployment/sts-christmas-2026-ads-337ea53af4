@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:56:04+00:00",
+ "updated": "2026-12-03T00:06:36+00:00",
  "adsets": [
   {
    "id": "120257494257840602",
@@ -15,7 +15,9 @@
    "landing_page_view": 0.0,
    "omni_initiated_checkout": 0.0,
    "omni_purchase": 0.0,
-   "omni_purchase_values": 0.0
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433041470602",
@@ -31,7 +33,9 @@
    "landing_page_view": 0.0,
    "omni_initiated_checkout": 0.0,
    "omni_purchase": 0.0,
-   "omni_purchase_values": 0.0
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433041220602",
@@ -40,14 +44,16 @@
    "start_time": "2026-12-02T05:19:00-08:00",
    "end_time": "2026-12-23T23:59:00-08:00",
    "lifetime_budget": 800.0,
-   "amount_spent": 16.56,
-   "impressions": 2089,
-   "reach": 1679,
-   "link_click": 25.0,
-   "landing_page_view": 11.0,
+   "amount_spent": 17.08,
+   "impressions": 2139,
+   "reach": 1753,
+   "link_click": 26.0,
+   "landing_page_view": 12.0,
    "omni_initiated_checkout": 1.0,
    "omni_purchase": 1.0,
-   "omni_purchase_values": 29.0
+   "omni_purchase_values": 29.0,
+   "hyros_sales": 1,
+   "hyros_revenue": 29.0
   },
   {
    "id": "120257433039440602",
@@ -63,7 +69,9 @@
    "landing_page_view": 0.0,
    "omni_initiated_checkout": 0.0,
    "omni_purchase": 0.0,
-   "omni_purchase_values": 0.0
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433039360602",
@@ -79,7 +87,9 @@
    "landing_page_view": 0.0,
    "omni_initiated_checkout": 0.0,
    "omni_purchase": 0.0,
-   "omni_purchase_values": 0.0
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433038770602",
@@ -95,7 +105,9 @@
    "landing_page_view": 0.0,
    "omni_initiated_checkout": 0.0,
    "omni_purchase": 0.0,
-   "omni_purchase_values": 0.0
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433038530602",
@@ -111,7 +123,9 @@
    "landing_page_view": 0.0,
    "omni_initiated_checkout": 0.0,
    "omni_purchase": 0.0,
-   "omni_purchase_values": 0.0
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433037750602",
@@ -127,7 +141,9 @@
    "landing_page_view": 0.0,
    "omni_initiated_checkout": 0.0,
    "omni_purchase": 0.0,
-   "omni_purchase_values": 0.0
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433037700602",
@@ -143,7 +159,9 @@
    "landing_page_view": 0.0,
    "omni_initiated_checkout": 0.0,
    "omni_purchase": 0.0,
-   "omni_purchase_values": 0.0
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257432984750602",
@@ -152,14 +170,16 @@
    "start_time": "2026-12-02T05:19:00-08:00",
    "end_time": "2026-12-09T23:59:00-08:00",
    "lifetime_budget": 400.0,
-   "amount_spent": 13.86,
-   "impressions": 1152,
-   "reach": 878,
-   "link_click": 25.0,
+   "amount_spent": 14.76,
+   "impressions": 1189,
+   "reach": 890,
+   "link_click": 26.0,
    "landing_page_view": 12.0,
    "omni_initiated_checkout": 2.0,
    "omni_purchase": 5.0,
-   "omni_purchase_values": 154.0
+   "omni_purchase_values": 154.0,
+   "hyros_sales": 3,
+   "hyros_revenue": 96.0
   },
   {
    "id": "120257433040080602",
@@ -175,7 +195,9 @@
    "landing_page_view": 0,
    "omni_initiated_checkout": 0,
    "omni_purchase": 0,
-   "omni_purchase_values": 0
+   "omni_purchase_values": 0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433040710602",
@@ -191,7 +213,9 @@
    "landing_page_view": 0,
    "omni_initiated_checkout": 0,
    "omni_purchase": 0,
-   "omni_purchase_values": 0
+   "omni_purchase_values": 0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433040780602",
@@ -207,7 +231,9 @@
    "landing_page_view": 0,
    "omni_initiated_checkout": 0,
    "omni_purchase": 0,
-   "omni_purchase_values": 0
+   "omni_purchase_values": 0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433040980602",
@@ -223,7 +249,9 @@
    "landing_page_view": 0,
    "omni_initiated_checkout": 0,
    "omni_purchase": 0,
-   "omni_purchase_values": 0
+   "omni_purchase_values": 0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   },
   {
    "id": "120257433041150602",
@@ -239,23 +267,29 @@
    "landing_page_view": 0,
    "omni_initiated_checkout": 0,
    "omni_purchase": 0,
-   "omni_purchase_values": 0
+   "omni_purchase_values": 0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
   }
  ],
  "daily": [
   {
    "date": "2026-12-02",
    "id": "120257432984750602",
-   "amount_spent": 13.86,
+   "amount_spent": 14.76,
    "omni_purchase": 5.0,
-   "omni_purchase_values": 154.0
+   "omni_purchase_values": 154.0,
+   "hyros_sales": 3,
+   "hyros_revenue": 96.0
   },
   {
    "date": "2026-12-02",
    "id": "120257433041220602",
-   "amount_spent": 16.56,
+   "amount_spent": 17.08,
    "omni_purchase": 1.0,
-   "omni_purchase_values": 29.0
+   "omni_purchase_values": 29.0,
+   "hyros_sales": 1,
+   "hyros_revenue": 29.0
   }
  ]
 }
