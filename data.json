@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:26:39+00:00",
+ "updated": "2026-12-05T13:27:06+00:00",
  "adsets": [
   {
    "id": "120257494257840602",
@@ -202,20 +202,20 @@
   {
    "id": "120257433037700602",
    "name": "12-04-26 | Christmas 2026 | 02 Traditional Sourdough",
-   "effective_status": "ACTIVE",
+   "effective_status": "PAUSED",
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-07T23:59:00-08:00",
    "lifetime_budget": 320.0,
-   "amount_spent": 79.72,
-   "impressions": 5779,
-   "reach": 4128,
+   "amount_spent": 82.45,
+   "impressions": 5959,
+   "reach": 4197,
    "link_click": 66.0,
    "landing_page_view": 55.0,
    "omni_initiated_checkout": 2.0,
    "omni_purchase": 2.0,
    "omni_purchase_values": 58.0,
-   "hyros_sales": 2,
-   "hyros_revenue": 58.0
+   "hyros_sales": 3,
+   "hyros_revenue": 87.0
   },
   {
    "id": "120257432984750602",
@@ -223,12 +223,12 @@
    "effective_status": "ACTIVE",
    "start_time": "2026-12-02T05:19:00-08:00",
    "end_time": "2026-12-07T23:59:00-08:00",
-   "lifetime_budget": 656.0,
-   "amount_spent": 316.42,
-   "impressions": 25206,
-   "reach": 14020,
-   "link_click": 402.0,
-   "landing_page_view": 296.0,
+   "lifetime_budget": 787.0,
+   "amount_spent": 329.14,
+   "impressions": 26085,
+   "reach": 14374,
+   "link_click": 411.0,
+   "landing_page_view": 301.0,
    "omni_initiated_checkout": 43.0,
    "omni_purchase": 80.0,
    "omni_purchase_values": 2369.0,
@@ -312,7 +312,7 @@
   {
    "date": "2026-12-04",
    "id": "120257432984750602",
-   "amount_spent": 140.2,
+   "amount_spent": 140.28,
    "omni_purchase": 40.0,
    "omni_purchase_values": 1150.0,
    "hyros_sales": 25,
@@ -321,7 +321,7 @@
   {
    "date": "2026-12-04",
    "id": "120257433037700602",
-   "amount_spent": 71.12,
+   "amount_spent": 71.23,
    "omni_purchase": 2.0,
    "omni_purchase_values": 58.0,
    "hyros_sales": 2,
@@ -339,7 +339,7 @@
   {
    "date": "2026-12-05",
    "id": "120257432984750602",
-   "amount_spent": 21.51,
+   "amount_spent": 34.15,
    "omni_purchase": 1.0,
    "omni_purchase_values": 29.0,
    "hyros_sales": 1,
@@ -348,11 +348,11 @@
   {
    "date": "2026-12-05",
    "id": "120257433037700602",
-   "amount_spent": 8.6,
+   "amount_spent": 11.22,
    "omni_purchase": 0.0,
    "omni_purchase_values": 0.0,
-   "hyros_sales": 0,
-   "hyros_revenue": 0.0
+   "hyros_sales": 1,
+   "hyros_revenue": 29.0
   }
  ]
 }
