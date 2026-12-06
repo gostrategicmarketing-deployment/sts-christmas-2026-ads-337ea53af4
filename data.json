@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:34:38+00:00",
+ "updated": "2026-12-06T05:35:10+00:00",
  "adsets": [
   {
    "id": "120257494257840602",
@@ -188,11 +188,11 @@
    "start_time": "2026-12-05T05:19:00-08:00",
    "end_time": "2026-12-08T23:59:00-08:00",
    "lifetime_budget": 400.0,
-   "amount_spent": 65.86,
-   "impressions": 4885,
-   "reach": 3547,
+   "amount_spent": 70.2,
+   "impressions": 5214,
+   "reach": 3793,
    "link_click": 39.0,
-   "landing_page_view": 30.0,
+   "landing_page_view": 31.0,
    "omni_initiated_checkout": 2.0,
    "omni_purchase": 1.0,
    "omni_purchase_values": 29.0,
@@ -209,7 +209,7 @@
    "amount_spent": 84.54,
    "impressions": 6090,
    "reach": 4286,
-   "link_click": 70.0,
+   "link_click": 71.0,
    "landing_page_view": 58.0,
    "omni_initiated_checkout": 5.0,
    "omni_purchase": 5.0,
@@ -224,16 +224,16 @@
    "start_time": "2026-12-02T05:19:00-08:00",
    "end_time": "2026-12-07T23:59:00-08:00",
    "lifetime_budget": 944.0,
-   "amount_spent": 485.68,
-   "impressions": 38574,
-   "reach": 21143,
-   "link_click": 599.0,
-   "landing_page_view": 486.0,
-   "omni_initiated_checkout": 62.0,
-   "omni_purchase": 106.0,
-   "omni_purchase_values": 3334.0,
-   "hyros_sales": 69,
-   "hyros_revenue": 2182.0
+   "amount_spent": 494.31,
+   "impressions": 39390,
+   "reach": 21629,
+   "link_click": 615.0,
+   "landing_page_view": 498.0,
+   "omni_initiated_checkout": 64.0,
+   "omni_purchase": 110.0,
+   "omni_purchase_values": 3468.0,
+   "hyros_sales": 70,
+   "hyros_revenue": 2211.0
   },
   {
    "id": "120257433040980602",
@@ -339,11 +339,11 @@
   {
    "date": "2026-12-05",
    "id": "120257432984750602",
-   "amount_spent": 190.09,
-   "omni_purchase": 27.0,
-   "omni_purchase_values": 994.0,
-   "hyros_sales": 21,
-   "hyros_revenue": 811.0
+   "amount_spent": 198.72,
+   "omni_purchase": 31.0,
+   "omni_purchase_values": 1128.0,
+   "hyros_sales": 22,
+   "hyros_revenue": 840.0
   },
   {
    "date": "2026-12-05",
@@ -357,7 +357,7 @@
   {
    "date": "2026-12-05",
    "id": "120257433037750602",
-   "amount_spent": 65.86,
+   "amount_spent": 70.2,
    "omni_purchase": 1.0,
    "omni_purchase_values": 29.0,
    "hyros_sales": 1,
