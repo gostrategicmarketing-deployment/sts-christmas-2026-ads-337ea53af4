@@ -118,6 +118,16 @@ body { background: var(--color-bg); color: var(--color-fg); font-family: var(--f
     <div class="xm-chart dash-skeleton" id="daily-chart" data-draw="daily" data-source="byday" style="min-height:200px"></div>
   </section>
 
+  <section class="xm-sec" id="roas-by-day">
+    <h2>ROAS by day, all ad sets</h2>
+    <p class="xm-note">Each point is one day's Hyros revenue ÷ that day's spend (Pacific time). The dashed line is the running ROAS from launch to that day. Above 1.00 the ads paid for themselves. Today's point is a partial day and moves until midnight PT.</p>
+    <ul class="xm-legend" aria-hidden="true">
+      <li><span class="xm-sw" data-sw="0"></span>Daily ROAS</li>
+      <li><span class="xm-sw" data-sw="1"></span>Running ROAS to date</li>
+    </ul>
+    <div class="xm-chart dash-skeleton" id="roas-chart" data-draw="roasday" data-source="byday" style="min-height:220px"></div>
+  </section>
+
   <section class="xm-sec" id="adset-table">
     <h2>Every ad set</h2>
     <div class="xm-tablewrap">
@@ -246,14 +256,19 @@ dash.calc('totals', {
 });
 
 dash.calc('byday', {
-  title: 'Spend and purchases by day',
-  description: 'Adds up every ad set for each day.',
+  title: 'Spend, purchases and ROAS by day',
+  description: 'Adds up every ad set for each day, then works out that day\'s ROAS (Hyros revenue ÷ spend) and the running ROAS from launch to that day.',
   inputs: ['daily'],
   fn: (daily) => d3.rollups(daily, (v) => ({
     spend: Math.round(d3.sum(v, (d) => d.amount_spent) * 100) / 100,
     purchases: d3.sum(v, (d) => d.hyros_sales || 0),
     revenue: Math.round(d3.sum(v, (d) => d.hyros_revenue || 0) * 100) / 100,
-  }), (d) => d.date).map(([date, o]) => ({ date, ...o })).sort((a, b) => a.date.localeCompare(b.date)),
+  }), (d) => d.date).map(([date, o]) => ({ date, ...o })).sort((a, b) => a.date.localeCompare(b.date))
+    .map((d, i, all) => {
+      const upTo = all.slice(0, i + 1), cs = d3.sum(upTo, (x) => x.spend), cr = d3.sum(upTo, (x) => x.revenue);
+      return { ...d, roas: d.spend > 0 ? Math.round(d.revenue / d.spend * 100) / 100 : null,
+        cum_spend: cs, cum_revenue: cr, cum_roas: cs > 0 ? Math.round(cr / cs * 100) / 100 : null };
+    }),
 });
 </script>
 <script>
@@ -405,6 +420,51 @@ dash.calc('byday', {
         ['strong', fd(pd(d.date))],
         ['span', `Spend ${xm.money2(d.spend)}`],
         ['span', `${d.purchases} purchases · ${xm.money2(d.revenue)}`],
+      ]))
+      .on('mouseleave', () => { tip.hidden = true; });
+  });
+
+  dash.draw('roasday', (el) => {
+    const s = dash.data('byday');
+    if (failOrWait(el, s, "Couldn't load the daily figures from Meta.")) return;
+    el.replaceChildren();
+    const rows = s.data.filter((d) => d.spend > 0);
+    const todayPT = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles' }).format(new Date());
+    if (!rows.length) { el.textContent = 'No spend yet.'; return; }
+    const W = Math.max(280, el.clientWidth || 600), H = 220, m = { t: 22, r: 12, b: 24, l: 48 };
+    const pd = d3.utcParse('%Y-%m-%d'), fd = d3.utcFormat('%b %-d');
+    const plotW = Math.min(W - m.l - m.r, rows.length * 90);
+    const x = d3.scalePoint().domain(rows.map((d) => d.date)).range([m.l, m.l + plotW]).padding(0.5);
+    const hi = Math.max(1.5, d3.max(rows, (d) => Math.max(d.roas || 0, d.cum_roas || 0)));
+    const y = d3.scaleLinear().domain([0, hi]).nice(4).range([H - m.b, m.t]);
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+      .attr('role', 'img').attr('aria-label', 'Daily ROAS and running ROAS across all ad sets');
+    const tip = document.createElement('div'); tip.className = 'xm-tip'; tip.hidden = true; el.appendChild(tip);
+    svg.append('g').selectAll('line').data(y.ticks(4)).join('line')
+      .attr('x1', m.l).attr('x2', m.l + plotW).attr('y1', (d) => y(d)).attr('y2', (d) => y(d)).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(y.ticks(4)).join('text')
+      .attr('x', m.l - 6).attr('y', (d) => y(d) + 4).attr('text-anchor', 'end').text((d) => d.toFixed(1) + 'x');
+    svg.append('line').attr('x1', m.l).attr('x2', m.l + plotW).attr('y1', y(1)).attr('y2', y(1))
+      .style('stroke', 'var(--cds-chart-reference)').style('stroke-width', 1.25).style('stroke-dasharray', '2 3');
+    svg.append('text').attr('x', m.l + plotW).attr('y', y(1) - 4).attr('text-anchor', 'end').text('Break-even 1.00').style('fill', 'var(--cds-chart-reference)');
+    const every = Math.ceil(rows.length / Math.max(1, Math.floor(plotW / 48)));
+    svg.append('g').selectAll('text').data(rows.filter((d, i) => i % every === 0)).join('text')
+      .attr('x', (d) => x(d.date)).attr('y', H - 6).attr('text-anchor', 'middle').text((d) => fd(pd(d.date)));
+    const line = (k) => d3.line().defined((d) => d[k] != null).x((d) => x(d.date)).y((d) => y(d[k]));
+    svg.append('path').datum(rows).attr('d', line('cum_roas')).style('fill', 'none').style('stroke', dash.colors[1])
+      .style('stroke-width', 2).style('stroke-dasharray', '6 4');
+    svg.append('path').datum(rows).attr('d', line('roas')).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2.25);
+    svg.append('g').selectAll('circle').data(rows).join('circle').attr('cx', (d) => x(d.date)).attr('cy', (d) => y(d.roas)).attr('r', 4)
+      .style('fill', dash.colors[0]).style('stroke', 'var(--color-bg)').style('stroke-width', 1.5);
+    if (plotW / rows.length >= 40) svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'lbl')
+      .attr('x', (d) => x(d.date)).attr('y', (d) => y(d.roas) - 9).attr('text-anchor', 'middle').text((d) => xm.x2(d.roas));
+    const step = rows.length > 1 ? x(rows[1].date) - x(rows[0].date) : plotW;
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (d) => x(d.date) - step / 2).attr('width', step)
+      .attr('y', m.t).attr('height', H - m.t - m.b).style('fill', 'transparent')
+      .on('mousemove', (ev, d) => tipAt(el, tip, ev, [
+        ['strong', fd(pd(d.date)) + (d.date === todayPT ? ' (today, so far)' : '')],
+        ['span', `ROAS ${xm.x2(d.roas)} · ${xm.money2(d.revenue)} on ${xm.money2(d.spend)}`],
+        ['span', `Running ROAS ${xm.x2(d.cum_roas)} · ${xm.money2(d.cum_revenue)} on ${xm.money2(d.cum_spend)}`],
       ]))
       .on('mouseleave', () => { tip.hidden = true; });
   });
