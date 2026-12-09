@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:21:05+00:00",
+ "updated": "2026-12-09T10:21:33+00:00",
  "adsets": [
   {
    "id": "120257578070420602",
@@ -242,10 +242,10 @@
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-11T23:59:00-08:00",
    "lifetime_budget": 320.0,
-   "amount_spent": 204.08,
-   "impressions": 15686,
+   "amount_spent": 204.44,
+   "impressions": 15715,
    "reach": 8523,
-   "link_click": 167.0,
+   "link_click": 168.0,
    "landing_page_view": 129.0,
    "omni_initiated_checkout": 8.0,
    "omni_purchase": 10.0,
@@ -474,7 +474,7 @@
   {
    "date": "2026-12-08",
    "id": "120257433037700602",
-   "amount_spent": 43.25,
+   "amount_spent": 43.26,
    "omni_purchase": 2.0,
    "omni_purchase_values": 58.0,
    "hyros_sales": 2,
@@ -492,7 +492,7 @@
   {
    "date": "2026-12-09",
    "id": "120257433037700602",
-   "amount_spent": 0.14,
+   "amount_spent": 0.49,
    "omni_purchase": 0.0,
    "omni_purchase_values": 0.0,
    "hyros_sales": 0,
