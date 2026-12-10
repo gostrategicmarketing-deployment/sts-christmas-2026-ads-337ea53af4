@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:38:01+00:00",
+ "updated": "2026-12-10T19:38:31+00:00",
  "adsets": [
   {
    "id": "120257578070420602",
@@ -188,9 +188,9 @@
    "start_time": "2026-12-09T05:19:00-08:00",
    "end_time": "2026-12-12T23:59:00-08:00",
    "lifetime_budget": 400.0,
-   "amount_spent": 86.02,
-   "impressions": 4631,
-   "reach": 3297,
+   "amount_spent": 86.08,
+   "impressions": 4636,
+   "reach": 3300,
    "link_click": 42.0,
    "landing_page_view": 28.0,
    "omni_initiated_checkout": 1.0,
@@ -242,11 +242,11 @@
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-11T23:59:00-08:00",
    "lifetime_budget": 384.0,
-   "amount_spent": 287.72,
-   "impressions": 21439,
-   "reach": 10306,
+   "amount_spent": 291.4,
+   "impressions": 21762,
+   "reach": 10486,
    "link_click": 227.0,
-   "landing_page_view": 167.0,
+   "landing_page_view": 168.0,
    "omni_initiated_checkout": 11.0,
    "omni_purchase": 15.0,
    "omni_purchase_values": 444.0,
@@ -266,8 +266,8 @@
    "link_click": 1075.0,
    "landing_page_view": 870.0,
    "omni_initiated_checkout": 114.0,
-   "omni_purchase": 193.0,
-   "omni_purchase_values": 5954.0,
+   "omni_purchase": 194.0,
+   "omni_purchase_values": 5992.0,
    "hyros_sales": 124,
    "hyros_revenue": 3537.0
   },
@@ -519,7 +519,7 @@
   {
    "date": "2026-12-09",
    "id": "120257433038770602",
-   "amount_spent": 78.78,
+   "amount_spent": 78.79,
    "omni_purchase": 1.0,
    "omni_purchase_values": 29.0,
    "hyros_sales": 1,
@@ -527,8 +527,17 @@
   },
   {
    "date": "2026-12-10",
+   "id": "120257432984750602",
+   "amount_spent": 0.0,
+   "omni_purchase": 1.0,
+   "omni_purchase_values": 38.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "date": "2026-12-10",
    "id": "120257433037700602",
-   "amount_spent": 29.16,
+   "amount_spent": 32.84,
    "omni_purchase": 1.0,
    "omni_purchase_values": 29.0,
    "hyros_sales": 1,
@@ -537,7 +546,7 @@
   {
    "date": "2026-12-10",
    "id": "120257433038770602",
-   "amount_spent": 7.24,
+   "amount_spent": 7.29,
    "omni_purchase": 2.0,
    "omni_purchase_values": 76.0,
    "hyros_sales": 1,
