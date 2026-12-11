@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:47:08+00:00",
+ "updated": "2026-12-11T13:47:45+00:00",
  "adsets": [
   {
    "id": "120257578070420602",
@@ -238,15 +238,15 @@
   {
    "id": "120257433037700602",
    "name": "12-04-26 | Christmas 2026 | 02 Traditional Sourdough",
-   "effective_status": "ACTIVE",
+   "effective_status": "PAUSED",
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-11T23:59:00-08:00",
    "lifetime_budget": 384.0,
-   "amount_spent": 332.52,
-   "impressions": 25116,
-   "reach": 11902,
-   "link_click": 255.0,
-   "landing_page_view": 190.0,
+   "amount_spent": 335.31,
+   "impressions": 25300,
+   "reach": 11945,
+   "link_click": 259.0,
+   "landing_page_view": 195.0,
    "omni_initiated_checkout": 12.0,
    "omni_purchase": 16.0,
    "omni_purchase_values": 473.0,
@@ -266,8 +266,8 @@
    "link_click": 1075.0,
    "landing_page_view": 870.0,
    "omni_initiated_checkout": 114.0,
-   "omni_purchase": 194.0,
-   "omni_purchase_values": 5992.0,
+   "omni_purchase": 195.0,
+   "omni_purchase_values": 6021.0,
    "hyros_sales": 125,
    "hyros_revenue": 3566.0
   },
@@ -537,7 +537,7 @@
   {
    "date": "2026-12-10",
    "id": "120257433037700602",
-   "amount_spent": 69.75,
+   "amount_spent": 69.81,
    "omni_purchase": 2.0,
    "omni_purchase_values": 58.0,
    "hyros_sales": 2,
@@ -563,8 +563,17 @@
   },
   {
    "date": "2026-12-11",
+   "id": "120257432984750602",
+   "amount_spent": 0.0,
+   "omni_purchase": 1.0,
+   "omni_purchase_values": 29.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "date": "2026-12-11",
    "id": "120257433037700602",
-   "amount_spent": 4.2,
+   "amount_spent": 6.93,
    "omni_purchase": 0.0,
    "omni_purchase_values": 0.0,
    "hyros_sales": 0,
