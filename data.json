@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-11T21:51:50+00:00",
+ "updated": "2026-12-11T22:52:18+00:00",
  "adsets": [
+  {
+   "id": "120257631224760602",
+   "name": "12-12-26 | Christmas 2026 | 15 Herbal Cold and Flu 40 Off",
+   "effective_status": "ACTIVE",
+   "start_time": "2026-12-12T01:00:00-08:00",
+   "end_time": "2026-12-18T23:59:00-08:00",
+   "lifetime_budget": 1000.0,
+   "amount_spent": 0.0,
+   "impressions": 0,
+   "reach": 0,
+   "link_click": 0.0,
+   "landing_page_view": 0.0,
+   "omni_initiated_checkout": 0.0,
+   "omni_purchase": 0.0,
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
   {
    "id": "120257578070420602",
    "name": "12-23-26 | Christmas 2026 | 12 Survival Gardening",
@@ -170,16 +188,16 @@
    "start_time": "2026-12-11T05:19:00-08:00",
    "end_time": "2026-12-14T23:59:00-08:00",
    "lifetime_budget": 480.0,
-   "amount_spent": 45.37,
-   "impressions": 4100,
-   "reach": 3048,
-   "link_click": 54.0,
-   "landing_page_view": 39.0,
-   "omni_initiated_checkout": 7.0,
-   "omni_purchase": 11.0,
-   "omni_purchase_values": 337.0,
-   "hyros_sales": 9,
-   "hyros_revenue": 279.0
+   "amount_spent": 56.8,
+   "impressions": 5190,
+   "reach": 3805,
+   "link_click": 73.0,
+   "landing_page_view": 51.0,
+   "omni_initiated_checkout": 8.0,
+   "omni_purchase": 12.0,
+   "omni_purchase_values": 366.0,
+   "hyros_sales": 13,
+   "hyros_revenue": 395.0
   },
   {
    "id": "120257433038770602",
@@ -242,8 +260,8 @@
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-11T23:59:00-08:00",
    "lifetime_budget": 384.0,
-   "amount_spent": 336.86,
-   "impressions": 25362,
+   "amount_spent": 336.91,
+   "impressions": 25364,
    "reach": 11977,
    "link_click": 261.0,
    "landing_page_view": 197.0,
@@ -573,7 +591,7 @@
   {
    "date": "2026-12-11",
    "id": "120257433037700602",
-   "amount_spent": 8.38,
+   "amount_spent": 8.43,
    "omni_purchase": 1.0,
    "omni_purchase_values": 38.0,
    "hyros_sales": 1,
@@ -591,11 +609,11 @@
   {
    "date": "2026-12-11",
    "id": "120257433039360602",
-   "amount_spent": 45.37,
-   "omni_purchase": 11.0,
-   "omni_purchase_values": 337.0,
-   "hyros_sales": 9,
-   "hyros_revenue": 279.0
+   "amount_spent": 56.8,
+   "omni_purchase": 12.0,
+   "omni_purchase_values": 366.0,
+   "hyros_sales": 13,
+   "hyros_revenue": 395.0
   }
  ]
 }
