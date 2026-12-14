@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-14T13:22:51+00:00",
+ "updated": "2026-12-14T14:23:21+00:00",
  "adsets": [
   {
    "id": "120257631224760602",
    "name": "12-12-26 | Christmas 2026 | 15 Herbal Cold and Flu 40 Off",
-   "effective_status": "ACTIVE",
+   "effective_status": "PAUSED",
    "start_time": "2026-12-12T01:00:00-08:00",
    "end_time": "2026-12-25T23:59:00-08:00",
    "lifetime_budget": 500.0,
    "amount_spent": 116.94,
    "impressions": 7591,
-   "reach": 4478,
+   "reach": 4488,
    "link_click": 69.0,
    "landing_page_view": 50.0,
    "omni_initiated_checkout": 2.0,
@@ -172,8 +172,8 @@
    "lifetime_budget": 576.0,
    "amount_spent": 251.9,
    "impressions": 18776,
-   "reach": 12403,
-   "link_click": 302.0,
+   "reach": 12706,
+   "link_click": 303.0,
    "landing_page_view": 233.0,
    "omni_initiated_checkout": 34.0,
    "omni_purchase": 47.0,
@@ -190,14 +190,14 @@
    "lifetime_budget": 400.0,
    "amount_spent": 320.24,
    "impressions": 27722,
-   "reach": 15290,
+   "reach": 15454,
    "link_click": 341.0,
    "landing_page_view": 265.0,
    "omni_initiated_checkout": 23.0,
    "omni_purchase": 37.0,
    "omni_purchase_values": 1091.0,
-   "hyros_sales": 27,
-   "hyros_revenue": 801.0
+   "hyros_sales": 28,
+   "hyros_revenue": 839.0
   },
   {
    "id": "120257433038770602",
@@ -208,7 +208,7 @@
    "lifetime_budget": 400.0,
    "amount_spent": 109.29,
    "impressions": 5531,
-   "reach": 3881,
+   "reach": 3883,
    "link_click": 52.0,
    "landing_page_view": 37.0,
    "omni_initiated_checkout": 1.0,
@@ -722,6 +722,15 @@
    "omni_purchase_values": 0.0,
    "hyros_sales": 0,
    "hyros_revenue": 0.0
+  },
+  {
+   "date": "2026-12-14",
+   "id": "120257433039360602",
+   "amount_spent": 0.0,
+   "omni_purchase": 0.0,
+   "omni_purchase_values": 0.0,
+   "hyros_sales": 1,
+   "hyros_revenue": 38.0
   },
   {
    "date": "2026-12-14",
