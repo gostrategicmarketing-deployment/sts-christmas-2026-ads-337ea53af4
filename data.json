@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:21:16+00:00",
+ "updated": "2026-12-19T05:21:52+00:00",
  "adsets": [
   {
    "id": "120257721146080602",
@@ -80,16 +80,16 @@
    "start_time": "2026-12-14T08:51:00-08:00",
    "end_time": "2026-12-23T23:59:00-08:00",
    "lifetime_budget": 864.0,
-   "amount_spent": 349.18,
-   "impressions": 30667,
-   "reach": 17491,
-   "link_click": 634.0,
-   "landing_page_view": 515.0,
+   "amount_spent": 353.06,
+   "impressions": 30996,
+   "reach": 17609,
+   "link_click": 640.0,
+   "landing_page_view": 520.0,
    "omni_initiated_checkout": 25.0,
-   "omni_purchase": 47.0,
-   "omni_purchase_values": 1490.0,
-   "hyros_sales": 35,
-   "hyros_revenue": 1123.0
+   "omni_purchase": 48.0,
+   "omni_purchase_values": 1509.5,
+   "hyros_sales": 36,
+   "hyros_revenue": 1152.0
   },
   {
    "id": "120257433041470602",
@@ -134,9 +134,9 @@
    "start_time": "2026-12-18T05:19:00-08:00",
    "end_time": "2026-12-21T23:59:00-08:00",
    "lifetime_budget": 400.0,
-   "amount_spent": 83.4,
-   "impressions": 4887,
-   "reach": 3449,
+   "amount_spent": 86.89,
+   "impressions": 5092,
+   "reach": 3548,
    "link_click": 54.0,
    "landing_page_view": 40.0,
    "omni_initiated_checkout": 6.0,
@@ -188,16 +188,16 @@
    "start_time": "2026-12-12T05:19:00-08:00",
    "end_time": "2026-12-25T23:59:00-08:00",
    "lifetime_budget": 994.0,
-   "amount_spent": 745.53,
-   "impressions": 55953,
-   "reach": 27595,
-   "link_click": 809.0,
-   "landing_page_view": 598.0,
-   "omni_initiated_checkout": 85.0,
-   "omni_purchase": 119.0,
-   "omni_purchase_values": 3504.0,
-   "hyros_sales": 103,
-   "hyros_revenue": 2847.0
+   "amount_spent": 747.04,
+   "impressions": 56096,
+   "reach": 27626,
+   "link_click": 813.0,
+   "landing_page_view": 602.0,
+   "omni_initiated_checkout": 86.0,
+   "omni_purchase": 120.0,
+   "omni_purchase_values": 3533.0,
+   "hyros_sales": 104,
+   "hyros_revenue": 2876.0
   },
   {
    "id": "120257433039360602",
@@ -951,11 +951,11 @@
   {
    "date": "2026-12-18",
    "id": "120257433039440602",
-   "amount_spent": 45.85,
-   "omni_purchase": 14.0,
-   "omni_purchase_values": 406.0,
-   "hyros_sales": 15,
-   "hyros_revenue": 413.0
+   "amount_spent": 47.36,
+   "omni_purchase": 15.0,
+   "omni_purchase_values": 435.0,
+   "hyros_sales": 16,
+   "hyros_revenue": 442.0
   },
   {
    "date": "2026-12-18",
@@ -978,7 +978,7 @@
   {
    "date": "2026-12-18",
    "id": "120257433040780602",
-   "amount_spent": 83.4,
+   "amount_spent": 86.89,
    "omni_purchase": 8.0,
    "omni_purchase_values": 217.0,
    "hyros_sales": 7,
@@ -987,11 +987,11 @@
   {
    "date": "2026-12-18",
    "id": "120257494257840602",
-   "amount_spent": 88.47,
-   "omni_purchase": 17.0,
-   "omni_purchase_values": 522.0,
-   "hyros_sales": 12,
-   "hyros_revenue": 348.0
+   "amount_spent": 92.35,
+   "omni_purchase": 18.0,
+   "omni_purchase_values": 541.5,
+   "hyros_sales": 13,
+   "hyros_revenue": 377.0
   }
  ]
 }
