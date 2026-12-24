@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:41:47+00:00",
+ "updated": "2026-12-24T21:42:17+00:00",
  "adsets": [
   {
    "id": "120257721146080602",
@@ -44,16 +44,16 @@
    "start_time": "2026-12-23T05:19:00-08:00",
    "end_time": "2026-12-26T23:59:00-08:00",
    "lifetime_budget": 400.0,
-   "amount_spent": 145.26,
-   "impressions": 9009,
-   "reach": 4534,
-   "link_click": 122.0,
-   "landing_page_view": 95.0,
-   "omni_initiated_checkout": 7.0,
-   "omni_purchase": 11.0,
-   "omni_purchase_values": 319.0,
-   "hyros_sales": 13,
-   "hyros_revenue": 386.0
+   "amount_spent": 148.28,
+   "impressions": 9276,
+   "reach": 4603,
+   "link_click": 125.0,
+   "landing_page_view": 98.0,
+   "omni_initiated_checkout": 8.0,
+   "omni_purchase": 12.0,
+   "omni_purchase_values": 348.0,
+   "hyros_sales": 14,
+   "hyros_revenue": 415.0
   },
   {
    "id": "120257578070080602",
@@ -67,9 +67,9 @@
    "reach": 6654,
    "link_click": 231.0,
    "landing_page_view": 184.0,
-   "omni_initiated_checkout": 10.0,
-   "omni_purchase": 18.0,
-   "omni_purchase_values": 565.0,
+   "omni_initiated_checkout": 11.0,
+   "omni_purchase": 19.0,
+   "omni_purchase_values": 594.0,
    "hyros_sales": 15,
    "hyros_revenue": 413.0
   },
@@ -186,13 +186,13 @@
    "name": "12-12-26 | Christmas 2026 | 07 Herbal First Aid",
    "effective_status": "ACTIVE",
    "start_time": "2026-12-12T05:19:00-08:00",
-   "end_time": "2026-12-25T23:59:00-08:00",
-   "lifetime_budget": 1192.0,
-   "amount_spent": 1088.76,
-   "impressions": 87431,
-   "reach": 39190,
-   "link_click": 1209.0,
-   "landing_page_view": 920.0,
+   "end_time": "2026-12-28T23:59:00-08:00",
+   "lifetime_budget": 1430.0,
+   "amount_spent": 1092.56,
+   "impressions": 87780,
+   "reach": 39250,
+   "link_click": 1213.0,
+   "landing_page_view": 923.0,
    "omni_initiated_checkout": 119.0,
    "omni_purchase": 174.0,
    "omni_purchase_values": 5166.99,
@@ -1167,7 +1167,7 @@
   {
    "date": "2026-12-24",
    "id": "120257433039440602",
-   "amount_spent": 40.66,
+   "amount_spent": 44.46,
    "omni_purchase": 15.0,
    "omni_purchase_values": 442.0,
    "hyros_sales": 11,
@@ -1186,19 +1186,19 @@
    "date": "2026-12-24",
    "id": "120257578070080602",
    "amount_spent": 0.0,
-   "omni_purchase": 0.0,
-   "omni_purchase_values": 0.0,
+   "omni_purchase": 1.0,
+   "omni_purchase_values": 29.0,
    "hyros_sales": 0,
    "hyros_revenue": 0.0
   },
   {
    "date": "2026-12-24",
    "id": "120257578070420602",
-   "amount_spent": 56.03,
-   "omni_purchase": 4.0,
-   "omni_purchase_values": 116.0,
-   "hyros_sales": 5,
-   "hyros_revenue": 145.0
+   "amount_spent": 59.05,
+   "omni_purchase": 5.0,
+   "omni_purchase_values": 145.0,
+   "hyros_sales": 6,
+   "hyros_revenue": 174.0
   }
  ]
 }
