@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:31:42+00:00",
+ "updated": "2026-12-24T04:32:29+00:00",
  "adsets": [
   {
    "id": "120257721146080602",
@@ -44,14 +44,14 @@
    "start_time": "2026-12-23T05:19:00-08:00",
    "end_time": "2026-12-26T23:59:00-08:00",
    "lifetime_budget": 400.0,
-   "amount_spent": 69.22,
-   "impressions": 4141,
-   "reach": 2552,
-   "link_click": 72.0,
-   "landing_page_view": 54.0,
-   "omni_initiated_checkout": 3.0,
-   "omni_purchase": 3.0,
-   "omni_purchase_values": 87.0,
+   "amount_spent": 74.27,
+   "impressions": 4543,
+   "reach": 2727,
+   "link_click": 74.0,
+   "landing_page_view": 56.0,
+   "omni_initiated_checkout": 4.0,
+   "omni_purchase": 5.0,
+   "omni_purchase_values": 145.0,
    "hyros_sales": 7,
    "hyros_revenue": 212.0
   },
@@ -188,14 +188,14 @@
    "start_time": "2026-12-12T05:19:00-08:00",
    "end_time": "2026-12-25T23:59:00-08:00",
    "lifetime_budget": 1192.0,
-   "amount_spent": 1038.75,
-   "impressions": 82998,
-   "reach": 37625,
-   "link_click": 1148.0,
-   "landing_page_view": 870.0,
+   "amount_spent": 1041.67,
+   "impressions": 83351,
+   "reach": 37728,
+   "link_click": 1152.0,
+   "landing_page_view": 872.0,
    "omni_initiated_checkout": 112.0,
-   "omni_purchase": 157.0,
-   "omni_purchase_values": 4666.99,
+   "omni_purchase": 158.0,
+   "omni_purchase_values": 4695.99,
    "hyros_sales": 132,
    "hyros_revenue": 3673.0
   },
@@ -1131,9 +1131,9 @@
   {
    "date": "2026-12-23",
    "id": "120257433039440602",
-   "amount_spent": 61.11,
-   "omni_purchase": 5.0,
-   "omni_purchase_values": 154.0,
+   "amount_spent": 64.03,
+   "omni_purchase": 6.0,
+   "omni_purchase_values": 183.0,
    "hyros_sales": 4,
    "hyros_revenue": 116.0
   },
@@ -1158,9 +1158,9 @@
   {
    "date": "2026-12-23",
    "id": "120257578070420602",
-   "amount_spent": 69.22,
-   "omni_purchase": 3.0,
-   "omni_purchase_values": 87.0,
+   "amount_spent": 74.27,
+   "omni_purchase": 5.0,
+   "omni_purchase_values": 145.0,
    "hyros_sales": 7,
    "hyros_revenue": 212.0
   }
