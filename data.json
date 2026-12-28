@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:54:56+00:00",
+ "updated": "2026-12-28T22:55:25+00:00",
  "adsets": [
   {
    "id": "120257721146080602",
@@ -86,10 +86,10 @@
    "link_click": 1254.0,
    "landing_page_view": 1020.0,
    "omni_initiated_checkout": 52.0,
-   "omni_purchase": 101.0,
-   "omni_purchase_values": 3228.0,
-   "hyros_sales": 75,
-   "hyros_revenue": 2380.0
+   "omni_purchase": 102.0,
+   "omni_purchase_values": 3257.0,
+   "hyros_sales": 76,
+   "hyros_revenue": 2409.0
   },
   {
    "id": "120257433041470602",
@@ -98,16 +98,16 @@
    "start_time": "2026-12-26T00:00:00-08:00",
    "end_time": "2026-12-31T23:59:00-08:00",
    "lifetime_budget": 600.0,
-   "amount_spent": 248.64,
-   "impressions": 20768,
-   "reach": 7869,
-   "link_click": 316.0,
-   "landing_page_view": 234.0,
+   "amount_spent": 251.81,
+   "impressions": 21038,
+   "reach": 7941,
+   "link_click": 319.0,
+   "landing_page_view": 237.0,
    "omni_initiated_checkout": 10.0,
    "omni_purchase": 15.0,
    "omni_purchase_values": 742.0,
    "hyros_sales": 13,
-   "hyros_revenue": 655.0
+   "hyros_revenue": 575.4
   },
   {
    "id": "120257433041220602",
@@ -1261,7 +1261,7 @@
    "omni_purchase": 4.0,
    "omni_purchase_values": 315.0,
    "hyros_sales": 3,
-   "hyros_revenue": 257.0
+   "hyros_revenue": 177.4
   },
   {
    "date": "2026-12-26",
@@ -1311,7 +1311,7 @@
   {
    "date": "2026-12-27",
    "id": "120257433041470602",
-   "amount_spent": 94.93,
+   "amount_spent": 94.96,
    "omni_purchase": 2.0,
    "omni_purchase_values": 148.0,
    "hyros_sales": 2,
@@ -1347,11 +1347,20 @@
   {
    "date": "2026-12-28",
    "id": "120257433041470602",
-   "amount_spent": 51.91,
+   "amount_spent": 55.05,
    "omni_purchase": 9.0,
    "omni_purchase_values": 279.0,
    "hyros_sales": 8,
    "hyros_revenue": 250.0
+  },
+  {
+   "date": "2026-12-28",
+   "id": "120257494257840602",
+   "amount_spent": 0.0,
+   "omni_purchase": 1.0,
+   "omni_purchase_values": 29.0,
+   "hyros_sales": 1,
+   "hyros_revenue": 29.0
   },
   {
    "date": "2026-12-28",
