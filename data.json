@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:52:42+00:00",
+ "updated": "2026-12-28T18:53:11+00:00",
  "adsets": [
   {
    "id": "120257721146080602",
@@ -53,7 +53,7 @@
    "omni_purchase": 31.0,
    "omni_purchase_values": 908.0,
    "hyros_sales": 26,
-   "hyros_revenue": 772.0
+   "hyros_revenue": 743.0
   },
   {
    "id": "120257578070080602",
@@ -98,11 +98,11 @@
    "start_time": "2026-12-26T00:00:00-08:00",
    "end_time": "2026-12-31T23:59:00-08:00",
    "lifetime_budget": 600.0,
-   "amount_spent": 224.16,
-   "impressions": 18658,
-   "reach": 7233,
-   "link_click": 290.0,
-   "landing_page_view": 219.0,
+   "amount_spent": 230.8,
+   "impressions": 19107,
+   "reach": 7354,
+   "link_click": 295.0,
+   "landing_page_view": 223.0,
    "omni_initiated_checkout": 10.0,
    "omni_purchase": 15.0,
    "omni_purchase_values": 742.0,
@@ -193,11 +193,11 @@
    "reach": 43270,
    "link_click": 1376.0,
    "landing_page_view": 1046.0,
-   "omni_initiated_checkout": 128.0,
+   "omni_initiated_checkout": 129.0,
    "omni_purchase": 190.0,
    "omni_purchase_values": 5604.99,
-   "hyros_sales": 154,
-   "hyros_revenue": 4298.0
+   "hyros_sales": 155,
+   "hyros_revenue": 4327.0
   },
   {
    "id": "120257433039360602",
@@ -1198,7 +1198,7 @@
    "omni_purchase": 8.0,
    "omni_purchase_values": 232.0,
    "hyros_sales": 8,
-   "hyros_revenue": 232.0
+   "hyros_revenue": 203.0
   },
   {
    "date": "2026-12-25",
@@ -1311,7 +1311,7 @@
   {
    "date": "2026-12-27",
    "id": "120257433041470602",
-   "amount_spent": 94.91,
+   "amount_spent": 94.93,
    "omni_purchase": 2.0,
    "omni_purchase_values": 148.0,
    "hyros_sales": 2,
@@ -1341,13 +1341,13 @@
    "amount_spent": 0.0,
    "omni_purchase": 1.0,
    "omni_purchase_values": 29.0,
-   "hyros_sales": 0,
-   "hyros_revenue": 0.0
+   "hyros_sales": 1,
+   "hyros_revenue": 29.0
   },
   {
    "date": "2026-12-28",
    "id": "120257433041470602",
-   "amount_spent": 27.45,
+   "amount_spent": 34.07,
    "omni_purchase": 9.0,
    "omni_purchase_values": 279.0,
    "hyros_sales": 8,
