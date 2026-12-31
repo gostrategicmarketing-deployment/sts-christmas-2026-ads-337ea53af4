@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:42:29+00:00",
+ "updated": "2026-12-31T14:42:55+00:00",
  "adsets": [
   {
    "id": "120257721146080602",
@@ -106,8 +106,8 @@
    "omni_initiated_checkout": 12.0,
    "omni_purchase": 23.0,
    "omni_purchase_values": 992.0,
-   "hyros_sales": 18,
-   "hyros_revenue": 729.4
+   "hyros_sales": 19,
+   "hyros_revenue": 758.4
   },
   {
    "id": "120257433041220602",
@@ -1458,8 +1458,8 @@
    "amount_spent": 0.0,
    "omni_purchase": 2.0,
    "omni_purchase_values": 76.0,
-   "hyros_sales": 1,
-   "hyros_revenue": 38.0
+   "hyros_sales": 2,
+   "hyros_revenue": 67.0
   }
  ]
 }
