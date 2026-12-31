@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:40:49+00:00",
+ "updated": "2026-12-31T11:41:17+00:00",
  "adsets": [
   {
    "id": "120257721146080602",
@@ -99,8 +99,8 @@
    "end_time": "2026-12-31T23:59:00-08:00",
    "lifetime_budget": 600.0,
    "amount_spent": 459.62,
-   "impressions": 39166,
-   "reach": 12086,
+   "impressions": 39169,
+   "reach": 12087,
    "link_click": 557.0,
    "landing_page_view": 409.0,
    "omni_initiated_checkout": 12.0,
